@@ -1,0 +1,9 @@
+{
+  "name": "filehasher",
+  "version": "1.0.0",
+  "description": "File Hash Calculator",
+  "main": "src/index.js",
+  "bin": { "filehasher": "./bin/cli.js" },
+  "author": "科技含量",
+  "license": "MIT"
+}
